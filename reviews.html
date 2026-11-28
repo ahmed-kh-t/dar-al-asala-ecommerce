@@ -1,0 +1,588 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دار الأصالة — تقييمات العملاء وآرائهم</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D1883C',
+        'success': '#0E7A55',
+        'on-success': '#FFFFFF',
+        'light-primary': '#003441',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F4C5C',
+        'light-on-primary-container': '#87BBCE',
+        'light-secondary': '#8C5000',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDAD5D',
+        'light-on-secondary-container': '#734000',
+        'light-tertiary': '#482700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#623D13',
+        'light-on-tertiary-container': '#DDA975',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FA',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F9F9FA',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#F9F9FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F5',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E2E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DCE4E7',
+        'light-on-surface-variant': '#40484B',
+        'light-outline': '#70787C',
+        'light-outline-variant': '#C0C8CB',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#9ACEE1',
+        'dark-primary': '#9ACEE1',
+        'dark-on-primary': '#003542',
+        'dark-primary-container': '#0F4C5C',
+        'dark-on-primary-container': '#87BBCE',
+        'dark-secondary': '#FFB874',
+        'dark-on-secondary': '#4B2800',
+        'dark-secondary-container': '#894D00',
+        'dark-on-secondary-container': '#FFCB9C',
+        'dark-tertiary': '#F3BC87',
+        'dark-on-tertiary': '#492901',
+        'dark-tertiary-container': '#623D13',
+        'dark-on-tertiary-container': '#DDA975',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E2E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#111415',
+        'dark-surface-bright': '#37393B',
+        'dark-surface-container-lowest': '#0C0F10',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333536',
+        'dark-on-surface': '#E1E2E4',
+        'dark-surface-variant': '#40484B',
+        'dark-on-surface-variant': '#C0C8CB',
+        'dark-outline': '#8A9295',
+        'dark-outline-variant': '#40484B',
+        'dark-inverse-surface': '#E1E2E4',
+        'dark-inverse-on-surface': '#2E3132',
+        'dark-inverse-primary': '#306576',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Amiri"', 'sans-serif'],
+        'headline': ['"Amiri"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-light-surface flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-3 flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: button-icon -->
+        <a href="../product-showcase/DarAlAsalaProduct.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="العودة إلى صفحة المنتج" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md">arrow_forward</span>
+        </a>
+        <h1 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">تقييمات العملاء</h1>
+      </div>
+
+      <!-- COMPONENT: badge-status -->
+      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">128 تقييم</span>
+      </span>
+    </header>
+
+    <main class="flex flex-col gap-gutter-lg px-page-margin pt-gutter-md">
+
+      <!-- Rating Summary Overview -->
+      <!-- COMPONENT: card-elevated -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <div class="flex items-baseline gap-1.5">
+              <span class="font-headline text-display-lg-mobile text-light-primary tabular-nums" data-design-text-token="display-lg-mobile">4.9</span>
+              <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">من 5</span>
+            </div>
+            <div class="flex items-center gap-0.5 text-light-secondary" aria-label="تقييم 4.9 من 5 نجوم">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">98% يوصين بهذا الفستان</span>
+          </div>
+
+          <!-- Star Distribution Bars -->
+          <div class="flex-1 flex flex-col gap-1.5">
+            <div class="flex items-center gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums w-4" data-design-text-token="label-sm">5</span>
+              <div class="flex-1 h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                <div class="h-full rounded-full bg-light-primary" style="width: 86%;"></div>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums w-8 text-left" data-design-text-token="label-sm">86%</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums w-4" data-design-text-token="label-sm">4</span>
+              <div class="flex-1 h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                <div class="h-full rounded-full bg-light-primary" style="width: 11%;"></div>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums w-8 text-left" data-design-text-token="label-sm">11%</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums w-4" data-design-text-token="label-sm">3</span>
+              <div class="flex-1 h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                <div class="h-full rounded-full bg-light-primary" style="width: 2%;"></div>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums w-8 text-left" data-design-text-token="label-sm">2%</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums w-4" data-design-text-token="label-sm">2</span>
+              <div class="flex-1 h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                <div class="h-full rounded-full bg-light-primary" style="width: 1%;"></div>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums w-8 text-left" data-design-text-token="label-sm">1%</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums w-4" data-design-text-token="label-sm">1</span>
+              <div class="flex-1 h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                <div class="h-full rounded-full bg-light-primary" style="width: 0%;"></div>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums w-8 text-left" data-design-text-token="label-sm">0%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-light-outline-variant pt-3 flex items-center justify-between">
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">هل اقتنيتِ الجبة من متجرنا؟</span>
+          <!-- COMPONENT: button-secondary -->
+          <button id="toggle-review-form-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-3 py-1.5 rounded-md bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">أضيفي تقييمك</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Collapsible Write Review Form -->
+      <section id="write-review-section" class="hidden rounded-md bg-light-surface-container-low p-gutter-md border border-light-outline-variant">
+        <form id="new-review-form" class="flex flex-col gap-gutter-sm">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">شاركي رأيك مع الزبونات</h2>
+
+          <div class="flex items-center gap-2">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">التقييم:</span>
+            <div class="flex items-center gap-1" id="star-picker">
+              <button type="button" data-stars="1" aria-label="نجمة واحدة" class="star-pick text-light-secondary"><span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" data-stars="2" aria-label="نجمتان" class="star-pick text-light-secondary"><span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" data-stars="3" aria-label="ثلاث نجوم" class="star-pick text-light-secondary"><span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" data-stars="4" aria-label="أربع نجوم" class="star-pick text-light-secondary"><span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" data-stars="5" aria-label="خمس نجوم" class="star-pick text-light-secondary"><span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">الاسم</span>
+              <input id="rev-name" type="text" required placeholder="مثال: ليندة م." class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-2.5 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <!-- COMPONENT: select-native -->
+            <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">اللون</span>
+              <select id="rev-color" class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-2.5 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="أخضر ملكي" data-img="../../images/dress_green.jpg">أخضر ملكي</option>
+                <option value="أصفر ذهبي" data-img="../../images/dress_yellow.jpg">أصفر ذهبي</option>
+                <option value="بنفسجي ملكي" data-img="../../images/dress_purple.jpg">بنفسجي ملكي</option>
+                <option value="أسود أنيق" data-img="../../images/dress_black.jpg">أسود أنيق</option>
+                <option value="عنابي أصيل" data-img="../../uploads/file_00000000508082109a5352587580fe1e-5d2543.png">عنابي أصيل</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">رأيك في القماش والقياس</span>
+            <textarea id="rev-comment" rows="3" required placeholder="اكتبي تجربتك مع الجبة والتوصيل..." class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+          </label>
+
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center px-gutter-lg py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">نشر التقييم</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Color Filter Bar -->
+      <section aria-label="تصفية التقييمات حسب اللون" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-xs overflow-x-auto pb-1" role="tablist">
+          <button type="button" data-filter="all" class="filter-chip shrink-0 px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">الكل</span>
+          </button>
+          <button type="button" data-filter="green" class="filter-chip shrink-0 px-3 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">أخضر</span>
+          </button>
+          <button type="button" data-filter="yellow" class="filter-chip shrink-0 px-3 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">أصفر</span>
+          </button>
+          <button type="button" data-filter="purple" class="filter-chip shrink-0 px-3 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">بنفسجي</span>
+          </button>
+          <button type="button" data-filter="black" class="filter-chip shrink-0 px-3 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container font-label text-label-sm transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">أسود</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Reviews Feed -->
+      <section id="reviews-list" aria-label="آراء الزبونات" class="flex flex-col gap-gutter-md">
+
+        <!-- Review 1 -->
+        <!-- COMPONENT: card-outlined -->
+        <article data-color="green" data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="review-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <div class="flex items-center gap-1.5">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">أمينة بن علي</h3>
+                <span class="inline-flex items-center gap-0.5 text-success font-label text-label-sm" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                  شراء مؤكد
+                </span>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">الجزائر العاصمة • منذ يومين</span>
+            </div>
+            <div class="flex items-center gap-0.5 text-light-secondary">
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </div>
+          </div>
+
+          <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+            ما شاء الله، القماش الساتان بارد وناعم والتطريز في الصدر متقن جداً. وصلتني في 24 ساعة وعاينتها قبل الدفع. اللون الأخضر في الحقيقة أجمل بكثير من الصورة!
+          </p>
+
+          <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <div class="flex items-center gap-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCaeAjsMxTUA-6Js3DqVMPst6Ip5yJ7UfbkoaagQB3PtJ4WK2I6o0xzN2K33Bp5JPstbI_c9zQpDSxpysKtef9o29MmMgWwsGDehKK1iASTb1uZHsenY-EQfRKHmr7j9TR2msNwE1WqMpPhKo-vtZXvNfNYNKLKRs-WeWLKwJyQLoIbJngEqEBrRQ_sPKbkPblklv6FroOtJOMoAqJ9h-1J4eugv1-kdcj_e_RATwKZ1wXwTmk" alt="جبة باللون الأخضر الملكي" class="w-9 h-11 object-cover rounded-sm">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">أخضر ملكي • مقاس M</span>
+            </div>
+            <button type="button" class="helpful-btn inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change" data-count="18">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">thumb_up</span>
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">مفيد (18)</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Review 2 -->
+        <!-- COMPONENT: card-outlined -->
+        <article data-color="purple" data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="review-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <div class="flex items-center gap-1.5">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">كنزة مزياني</h3>
+                <span class="inline-flex items-center gap-0.5 text-success font-label text-label-sm" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                  شراء مؤكد
+                </span>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">تيزي وزو • منذ 5 أيام</span>
+            </div>
+            <div class="flex items-center gap-0.5 text-light-secondary">
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </div>
+          </div>
+
+          <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+            أخذت البنفسجي لمناسبة عائلية، الحزام التقليدي والشراشيب يعطيان لمسة فخامة رائعة، والمقاس L جاء مضبوطاً تماماً. التغليف كان أنيقاً جداً.
+          </p>
+
+          <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <div class="flex items-center gap-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtryZHOqQVgabQUrnB-qpDRhi3T4xxzwLA9866n3GiIsX3pLlRk0iyPftS5PhWvWJq8xEZJY4UHbM8SoNvsc1SA4SHHwlUJ11hwWnuUI7ALAR6pgQOPY0X288yOy8SAH34dWExeZ-9ceVf5Y4qEC8142AxBLk_QVlirSnUuJxbr1yla2S71RFUzhMgDBjtSp-6XYOfyQJ36LoPYlcKjS1j_HHBocsuDcbmEwdzRhW17Gq-AiMy" alt="جبة باللون البنفسجي الملكي" class="w-9 h-11 object-cover rounded-sm">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">بنفسجي ملكي • مقاس L</span>
+            </div>
+            <button type="button" class="helpful-btn inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change" data-count="12">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">thumb_up</span>
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">مفيد (12)</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Review 3 -->
+        <!-- COMPONENT: card-outlined -->
+        <article data-color="yellow" data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="review-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <div class="flex items-center gap-1.5">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">مريم ساسي</h3>
+                <span class="inline-flex items-center gap-0.5 text-success font-label text-label-sm" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                  شراء مؤكد
+                </span>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">وهران • منذ أسبوع</span>
+            </div>
+            <div class="flex items-center gap-0.5 text-light-secondary">
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </div>
+          </div>
+
+          <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+            اللون الأصفر الذهبي مبهج جداً ومناسب للأعراس والسهرات. الدانتيل على الأكمام ناعم ولا يسبب أي حكة. أنصح بها بشدة.
+          </p>
+
+          <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <div class="flex items-center gap-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCctGAMwT1K9QessfICSqOpUmxSsL1TxnPz0XP9pdepAcQt9BLnYS3zOBtu8w0jtQRV42gJsRMl5kG1BawcPcTgxQQ-UZdyMEV037q7mM7FnotGjr2OltXtwG05Z1f8b7p3gwzMzai7zXlV_VIHGqe-88HpOe97S5eJxJ47Z_JpqVqH6CsVm-IRdj_bnK_pgGd8L-Boeve1j5UgBbsrCZvcz0MP9SZVj9QEgGnV30c3B8Y5z47J" alt="جبة باللون الأصفر الذهبي" class="w-9 h-11 object-cover rounded-sm">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">أصفر ذهبي • مقاس S</span>
+            </div>
+            <button type="button" class="helpful-btn inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change" data-count="9">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">thumb_up</span>
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">مفيد (9)</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Review 4 -->
+        <!-- COMPONENT: card-outlined -->
+        <article data-color="black" data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="review-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <div class="flex items-center gap-1.5">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">نور الهدى لعماري</h3>
+                <span class="inline-flex items-center gap-0.5 text-success font-label text-label-sm" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                  شراء مؤكد
+                </span>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">قسنطينة • منذ أسبوعين</span>
+            </div>
+            <div class="flex items-center gap-0.5 text-light-secondary">
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">star</span>
+            </div>
+          </div>
+
+          <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+            الأسود مع الألوان الزاهية في التطريز فخم للغاية. طلبت استبدال المقاس من M إلى L وتمت العملية بسلاسة تامة خلال يومين.
+          </p>
+
+          <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+            <div class="flex items-center gap-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJZeOqIyBZ7C9jvbcHHcROa9HqxcHJdjjJ7goGSw7z-wici_SOQxf-8kSXQYfiVNR_Epuq6573vYAhA6QZ98b2EfCJc3YeBx5hsxR72IO4TjvsMtGlITYK-SGWntG_SoyHYLZ8l9LghBpWbvUOWJgVBFvV5ld20SR_GWe0lkciAQgeNcErW5j7jFEnmssaYbxMV1-pzkLZ3rp8iIv2M2OCOw_Ra2IKTIoeEoegoeQWIl4CfA" alt="جبة باللون الأسود الأنيق" class="w-9 h-11 object-cover rounded-sm">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">أسود أنيق • مقاس L</span>
+            </div>
+            <button type="button" class="helpful-btn inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change" data-count="7">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">thumb_up</span>
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">مفيد (7)</span>
+            </button>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- Sticky Bottom Bar -->
+    <div class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-3 flex items-center justify-between gap-gutter-md">
+      <div class="flex flex-col">
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">جبة تقليدية مطرزة</span>
+        <span class="font-headline text-headline-sm text-light-primary tabular-nums" data-design-text-token="headline-sm">8,500 د.ج</span>
+      </div>
+      <!-- COMPONENT: button-with-icon -->
+      <a href="../product-showcase/DarAlAsalaProduct.html#order-form" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">اطلبي الآن</span>
+      </a>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var selectedStars = 5;
+
+      // Toggle write review form
+      document.getElementById('toggle-review-form-btn').addEventListener('click', function () {
+        document.getElementById('write-review-section').classList.toggle('hidden');
+      });
+
+      // Star picker
+      document.querySelectorAll('.star-pick').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedStars = parseInt(btn.getAttribute('data-stars'), 10);
+          document.querySelectorAll('.star-pick').forEach(function (b) {
+            var val = parseInt(b.getAttribute('data-stars'), 10);
+            var icon = b.querySelector('span');
+            icon.style.fontVariationSettings = val <= selectedStars ? "'FILL' 1" : "'FILL' 0";
+          });
+        });
+      });
+
+      // Filter chips
+      document.querySelectorAll('.filter-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          document.querySelectorAll('.filter-chip').forEach(function (c) {
+            c.classList.remove('bg-light-primary', 'text-light-on-primary');
+            c.classList.add('bg-light-surface-container-low', 'text-light-on-surface');
+          });
+          chip.classList.remove('bg-light-surface-container-low', 'text-light-on-surface');
+          chip.classList.add('bg-light-primary', 'text-light-on-primary');
+
+          var filter = chip.getAttribute('data-filter');
+          document.querySelectorAll('.review-card').forEach(function (card) {
+            if (filter === 'all' || card.getAttribute('data-color') === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Helpful buttons
+      document.getElementById('reviews-list').addEventListener('click', function (e) {
+        var btn = e.target.closest('.helpful-btn');
+        if (!btn || btn.getAttribute('data-voted') === 'true') return;
+        var count = parseInt(btn.getAttribute('data-count'), 10) + 1;
+        btn.setAttribute('data-count', count);
+        btn.setAttribute('data-voted', 'true');
+        btn.classList.remove('bg-light-surface-container-low', 'text-light-on-surface-variant');
+        btn.classList.add('bg-light-primary', 'text-light-on-primary');
+        btn.querySelector('span:last-child').textContent = 'مفيد (' + count + ')';
+      });
+
+      // Submit new review
+      document.getElementById('new-review-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('rev-name').value.trim();
+        var colorSel = document.getElementById('rev-color');
+        var colorName = colorSel.value;
+        var imgSrc = colorSel.options[colorSel.selectedIndex].getAttribute('data-img');
+        var comment = document.getElementById('rev-comment').value.trim();
+
+        var starsHtml = '';
+        for (var i = 1; i <= 5; i++) {
+          starsHtml += '<span class="material-symbols-outlined text-body-md" ' + (i <= selectedStars ? 'style="font-variation-settings: \'FILL\' 1;"' : '') + ' aria-hidden="true">star</span>';
+        }
+
+        var card = document.createElement('article');
+        card.setAttribute('data-color', 'all');
+        card.className = 'review-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm';
+        card.innerHTML =
+          '<div class="flex items-start justify-between gap-2">' +
+            '<div class="flex flex-col gap-0.5">' +
+              '<h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">' + name + '</h3>' +
+              '<span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">الآن</span>' +
+            '</div>' +
+            '<div class="flex items-center gap-0.5 text-light-secondary">' + starsHtml + '</div>' +
+          '</div>' +
+          '<p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">' + comment + '</p>' +
+          '<div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">' +
+            '<div class="flex items-center gap-2">' +
+              '<img src="' + imgSrc + '" alt="' + colorName + '" class="w-9 h-11 object-cover rounded-sm">' +
+              '<span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">' + colorName + '</span>' +
+            '</div>' +
+          '</div>';
+
+        var list = document.getElementById('reviews-list');
+        list.insertBefore(card, list.firstChild);
+        document.getElementById('new-review-form').reset();
+        document.getElementById('write-review-section').classList.add('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>
